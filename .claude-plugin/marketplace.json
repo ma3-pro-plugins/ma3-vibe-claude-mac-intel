@@ -15,11 +15,11 @@
       },
       "source": {
         "source": "archive",
-        "url": "https://shop.ma3-pro-plugins.com/agent-plugins/claude/0.2.3/ma3-vibe-0.2.3-mac-intel.zip",
-        "sha256": "81af2defb8c771c2fdb2ff8e70dc243d9458f0d560b9f521c11ecf4489434d21"
+        "url": "https://shop.ma3-pro-plugins.com/agent-plugins/claude/0.2.4/ma3-vibe-0.2.4-mac-intel.zip",
+        "sha256": "4412dd3a985ceb80856fa53dc7126c4e3d40f19d9d94478a432207b6a5b72570"
       },
       "description": "Work on a grandMA3 show with Claude Code: MA3 Vibe's grandMA3 knowledge base, and your console or onPC through bridge-server on this computer. For a Mac with an Intel processor only.",
-      "version": "0.2.3"
+      "version": "0.2.4"
     }
   ]
 }
